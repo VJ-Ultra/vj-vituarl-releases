@@ -1,7 +1,7 @@
 {
-  "version": null,
-  "release_date": null,
-  "url": null,
-  "sha256": null,
-  "notes": "Chưa có bản phát hành."
+    "version":  "0.1.0",
+    "release_date":  "2026-11-29",
+    "url":  "https://github.com/VJ-Ultra/vj-vituarl-releases/releases/download/v0.1.0/VJ-Vituarl-Setup-0.1.0.exe",
+    "sha256":  "16b4da09f3996822a17742cc80544700902b44eb6e01fcfc7959b000f3185a21",
+    "notes":  "Bản phát hành đầu tiên của VJ-Vituarl.\n\n- Timeline nhiều track: nhạc, ảnh, video, chữ; kịch bản chương trình chia theo mục, chuyển mục bằng một phím.\n- Web cho MC trên điện thoại (quét QR), màn hình sân khấu, nhắn tin MC – đạo diễn.\n- Tường lời chúc, karaoke khách, bình chọn, bốc thăm may mắn qua QR.\n- An toàn khi chạy show: tự lưu và khôi phục, tự chuyển thiết bị âm thanh, limiter, nghe thử bằng tai nghe, máy dự phòng nóng (gói Studio).\n- Bản miễn phí dùng không giới hạn thời gian. Kích hoạt Pro/Studio: Trợ giúp › Giấy phép…\n\nYêu cầu: Windows 10/11 64-bit. Nếu Windows hiện «Windows protected your PC», bấm More info → Run anyway."
 }
