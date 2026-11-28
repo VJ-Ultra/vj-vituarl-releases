@@ -1,3 +1,5 @@
+<p align="center"><img src="https://vj-ultra.github.io/vj-vituarl-home/logo.png" alt="VJ-Vituarl" width="128"></p>
+
 # VJ-Vituarl – Tải về
 
 Phần mềm Windows điều khiển âm thanh và màn hình trình chiếu cho sự kiện.
