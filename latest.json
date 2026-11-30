@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.0",
-    "release_date":  "2026-11-29",
-    "url":  "https://github.com/VJ-Ultra/vj-vituarl-releases/releases/download/v0.1.0/VJ-Vituarl-Setup-0.1.0.exe",
-    "sha256":  "16b4da09f3996822a17742cc80544700902b44eb6e01fcfc7959b000f3185a21",
-    "notes":  "Bản phát hành đầu tiên của VJ-Vituarl.\n\n- Timeline nhiều track: nhạc, ảnh, video, chữ; kịch bản chương trình chia theo mục, chuyển mục bằng một phím.\n- Web cho MC trên điện thoại (quét QR), màn hình sân khấu, nhắn tin MC – đạo diễn.\n- Tường lời chúc, karaoke khách, bình chọn, bốc thăm may mắn qua QR.\n- An toàn khi chạy show: tự lưu và khôi phục, tự chuyển thiết bị âm thanh, limiter, nghe thử bằng tai nghe, máy dự phòng nóng (gói Studio).\n- Bản miễn phí dùng không giới hạn thời gian. Kích hoạt Pro/Studio: Trợ giúp › Giấy phép…\n\nYêu cầu: Windows 10/11 64-bit. Nếu Windows hiện «Windows protected your PC», bấm More info → Run anyway."
+    "version":  "0.1.1",
+    "release_date":  "2026-11-30",
+    "url":  "https://github.com/VJ-Ultra/vj-vituarl-releases/releases/download/v0.1.1/VJ-Vituarl-Setup-0.1.1.exe",
+    "sha256":  "3109f0cf1b92622ec3a5e0feac120ffbd697d915864ccd0e31dccf37e8b150c9",
+    "notes":  "Sửa lỗi: app không mở được (tắt ngay, không hiện gì) trên một số máy dùng card đồ hoạ Intel đời cũ, do driver Vulkan của Intel bị lỗi. Trên Windows, app giờ vẽ giao diện bằng DirectX 12.\n\nYêu cầu: Windows 10/11 64-bit. Nếu Windows hiện «Windows protected your PC», bấm More info → Run anyway."
 }
