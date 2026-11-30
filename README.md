@@ -1,4 +1,4 @@
-<p align="center"><img src="https://vj-ultra.github.io/vj-vituarl-home/logo.png" alt="VJ-Vituarl" width="128"></p>
+<p align="center"><img src="https://vj-vituarl-home.phanhuy121096.workers.dev/logo.png" alt="VJ-Vituarl" width="128"></p>
 
 # VJ-Vituarl – Tải về
 
