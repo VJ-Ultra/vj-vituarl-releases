@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.1",
+    "version":  "0.1.2",
     "release_date":  "2026-11-30",
-    "url":  "https://github.com/VJ-Ultra/vj-vituarl-releases/releases/download/v0.1.1/VJ-Vituarl-Setup-0.1.1.exe",
-    "sha256":  "3109f0cf1b92622ec3a5e0feac120ffbd697d915864ccd0e31dccf37e8b150c9",
-    "notes":  "Sửa lỗi: app không mở được (tắt ngay, không hiện gì) trên một số máy dùng card đồ hoạ Intel đời cũ, do driver Vulkan của Intel bị lỗi. Trên Windows, app giờ vẽ giao diện bằng DirectX 12.\n\nYêu cầu: Windows 10/11 64-bit. Nếu Windows hiện «Windows protected your PC», bấm More info → Run anyway."
+    "url":  "https://github.com/VJ-Ultra/vj-vituarl-releases/releases/download/v0.1.2/VJ-Vituarl-Setup-0.1.2.exe",
+    "sha256":  "2c7caf639589388f672d4d473c2b57acc06592e5262e2c66c12243146532882b",
+    "notes":  "- Tự kiểm tra bản mới khi mở app: có bản mới thì hiện thông báo dưới menu (Có gì mới / Tải về / Để sau). Không tự cài, không làm gián đoạn show. Kiểm tra tay hoặc tắt ở Trợ giúp.\n- App gặp lỗi thì hiện hộp thoại và ghi file %APPDATA%\\VJ-Vituarl\\crash.log – gửi file này cho hỗ trợ để xử lý nhanh.\n- Gồm bản sửa của 0.1.1: app không mở được trên máy card đồ hoạ Intel đời cũ.\n\nYêu cầu: Windows 10/11 64-bit. Nếu Windows hiện «Windows protected your PC», bấm More info → Run anyway."
 }
