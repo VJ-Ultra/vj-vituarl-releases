@@ -1,7 +1,7 @@
 {
-    "version":  "0.1.2",
-    "release_date":  "2026-11-30",
-    "url":  "https://github.com/VJ-Ultra/vj-vituarl-releases/releases/download/v0.1.2/VJ-Vituarl-Setup-0.1.2.exe",
-    "sha256":  "2c7caf639589388f672d4d473c2b57acc06592e5262e2c66c12243146532882b",
-    "notes":  "- Tự kiểm tra bản mới khi mở app: có bản mới thì hiện thông báo dưới menu (Có gì mới / Tải về / Để sau). Không tự cài, không làm gián đoạn show. Kiểm tra tay hoặc tắt ở Trợ giúp.\n- App gặp lỗi thì hiện hộp thoại và ghi file %APPDATA%\\VJ-Vituarl\\crash.log – gửi file này cho hỗ trợ để xử lý nhanh.\n- Gồm bản sửa của 0.1.1: app không mở được trên máy card đồ hoạ Intel đời cũ.\n\nYêu cầu: Windows 10/11 64-bit. Nếu Windows hiện «Windows protected your PC», bấm More info → Run anyway."
+    "version":  "0.1.3",
+    "release_date":  "2026-12-01",
+    "url":  "https://github.com/VJ-Ultra/vj-vituarl-releases/releases/download/v0.1.3/VJ-Vituarl-Setup-0.1.3.exe",
+    "sha256":  "69450b10d8f4ec5f23fc87a3360dc83160a3d462effb356d7fca613ba55f0000",
+    "notes":  "- Bảo vệ license tốt hơn: app xác nhận license online khi mở (cần mạng lúc kích hoạt và ít nhất 30 ngày một lần; mất mạng vẫn chạy bình thường trong 30 ngày). License mới dùng dạng khoá VJ2 – bản 0.1.2 trở về trước không đọc được, nên hãy cập nhật bản này trước khi nhập khoá mới.\n- Khoá license dạng cũ (VJ1…) vẫn dùng được tới hết 30/01/2027. Bên bán sẽ gửi khoá mới; bạn cũng có thể tra cứu khoá mới trên website (mục Tra cứu license).\n- Mã máy hiển thị dài hơn (32 ký tự).\n\nYêu cầu: Windows 10/11 64-bit. Nếu Windows hiện «Windows protected your PC», bấm More info → Run anyway."
 }
